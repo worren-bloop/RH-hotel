@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Booking at THE R&H</title>
+    <link rel="stylesheet" href="assets/css/booking.css">
+
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    
+</head>
+<body>
+
+    <div class="topbar">
+        <label class="hamburger" for="menuToggle">
+            <div></div>
+            <div></div>
+            <div></div>
+        </label>
+
+        <input type="checkbox" id="menuToggle" style="display:none;">
+        <div class="pop-out-menu">
+            <a href="room&Suites.html">Room & Suites</a>
+            <a href="amenities.html">Amenities</a>
+            <a href="dining.html">Dining</a>
+            <a href="event&meeting.html">Meeting & Events</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="locateus.html">Locate Us</a>
+        </div>
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/images/logo.png" alt="The R&H Hotel Logo">
+            </a>
+        </div>
+    </div>
+
+    <div class="head">
+        <h1>Book a Room</h1>
+        <hr>
+    </div>
+
+    <div class="content">
+        <form action="donebooking.html" method="GET">
+            <!-- Step 1: Select Dates -->
+            <h2>Check-in & Check-out Date</h2>
+            <br>
+            <input type="date" id="checkin" name="checkin" required>
+            <h3>UNTIL</h3>
+            <input type="date" id="checkout" name="checkout" required>
+            <br><br>
+
+            <!-- Step 2: Select Room Type -->
+            <h2>Select Room Type</h2><br>
+            <input type="checkbox" value="Deluxe Balcony Twin">Deluxe Balcony Twin - RM600/night</input>
+            <select name="quantity" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="checkbox" value="Deluxe Balcony King">Deluxe Balcony King - RM700/night</input>
+            <select name="quantity" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select><br><br>
+            <input type="checkbox" value="Grand Terrace King">Grand Terrace King - RM1000/night</input>&nbsp;
+            <select name="quantity" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="checkbox" value="Penthouse Suite">Penthouse Suite - RM1300/night</input>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <select name="quantity" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select><br><br>
+            <input type="checkbox" value="Terrace Suite">Terrace Suite - RM1600/night</input>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <select name="quantity" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select><br><br>
+
+            <div class="form-container">
+                <div class="guest-details">
+                    <h2>Guest Details</h2><br>
+                    <label for="name">Full Name:</label>
+                    <input class="name" type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required><br><br>
+                </div>
+
+                <div class="payment-details">
+                    <h2>Payment</h2><br>
+                    <label for="cardNumber">Card Number:</label>
+                    <input type="text" id="cardNumber" name="cardNumber" required><br><br>
+
+                    <label for="expiration">Expiration Date (MM/YY):</label>
+                    <input type="text" id="expiration" name="expiration" required><br><br>
+
+                    <label for="cvv">CVV:</label>
+                    <input type="text" id="cvv" name="cvv" required><br><br>
+                </div>
+            </div>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 The R&H Hotel</p>
+    </div>
+
+</body>
+</html>

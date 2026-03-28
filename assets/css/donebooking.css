@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: bodoni mt;
+    background-color: beige;
+}
+
+.topbar {
+    background-color: #2b3618;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.hamburger {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.hamburger div {
+    width: 30px;
+    height: 3px;
+    background-color: #d8a444;
+    margin: 4px 0;
+}
+
+.pop-out-menu {
+    height: 0;
+    width: 100%;
+    background-color: #333;
+    opacity: 0;
+    position: absolute;
+    left: 0;
+    top: 80px;
+    transition: height 0.5s ease, opacity 0.5s ease;
+    overflow: hidden;
+}
+
+#menuToggle:checked ~ .pop-out-menu {
+    height: auto;
+    opacity: 0.98;
+}
+
+.pop-out-menu a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    text-align: left;
+}
+
+.pop-out-menu a:hover {
+    background-color: #666;
+}
+
+.logo img {
+    width: 100px;
+    margin-right: 40px;
+}
+
+.content {
+    margin-top: 80px;
+    text-align: center;
+    padding: 20px;
+}
+
+.content h2 {
+    font-size: 50px;
+    color: #2b3618;
+    margin: 0px;
+}
+
+.footer {
+    margin-top: 5vh;
+}

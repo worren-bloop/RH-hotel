@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The R&H Hotel - Dining</title>
+    <link rel="stylesheet" href="assets/css/dining.css">
+
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <!-- Hamburger Menu Icon -->
+        <label class="hamburger" for="menuToggle">
+            <div></div>
+            <div></div>
+            <div></div>
+        </label>
+
+        <!-- Hidden Checkbox to control menu toggle -->
+        <input type="checkbox" id="menuToggle">
+
+        <!-- Pop-out Menu -->
+        <div class="pop-out-menu">
+            <a href="room&Suites.html">Room & Suites</a>
+            <a href="amenities.html">Amenities</a>
+            <a href="event&meeting.html">Meeting & Events</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contactus.html">Contact Us</a>
+            <a href="locateus.html">Locate Us</a>
+        </div>
+
+        <!-- Logo -->
+        <a href="index.html">
+            <img src="assets/images/logo.png" alt="The R&H Hotel Logo">
+        </a>
+
+        <!-- Reserve Button -->
+        <div class="reserve-btn">
+			<button><a href="Booking.html">RESERVE NOW</a></button>
+		</div>
+
+        <!-- Address -->
+        <div class="address">
+            <p>3, Jalan PJS 11/15, Bandar Sunway,<br>47500 Petaling Jaya, Selangor<br>Malaysia</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <!-- Header Title -->
+        <div class="header-title">
+            DINING at THE R&H
+        </div>
+		
+		<div><hr></div>
+
+        <!-- Flex Container for Form and Dining Options -->
+        <div class="flex-container">
+            <!-- Form Section -->
+            <div class="form-section">
+                <h2>Make Your Reservation Now</h2>
+                <form action="donebooking.html" method="GET">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+					
+					<label for="pax">Pax:</label>
+					<input type="number" id="pax" name="pax" min="1" max="100" required>
+
+                    <label for="date">Reservation Date:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="time">Time:</label>
+                    <input type="time" id="time" name="time" required>
+
+                    <label for="diningType">Dining Type:</label>
+                    <select id="diningType" name="diningType" required>
+                        <option value="cafe">Cafe</option>
+                        <option value="deluxeLounge">Deluxe Lounge</option>
+                        <option value="fineDining">Fine Dining</option>
+                        <option value="poolside">Poolside Dining</option>
+                    </select>
+
+                    <button type="submit">Reserve Now</button>
+                </form>
+            </div>
+			
+			<hr color="#d3d3d3">
+
+            <!-- Dining Types Section -->
+            <div class="dining-section">
+                <h2>Dining Options</h2>
+                <div class="dining-type">
+                    <h3>Cafe</h3>
+                    <p>Enjoy a cozy atmosphere with a selection of light meals and beverages.<br>RM 40++/person<br></p>
+                </div>
+                <div class="dining-type">
+                    <h3>Deluxe Lounge</h3>
+                    <p>A perfect spot for relaxation with premium snacks and cocktails.<br>RM 60++/person<br></p>
+                </div>
+                <div class="dining-type">
+                    <h3>Fine Dining</h3>
+                    <p>Experience exquisite cuisine and elegant ambiance.<br>RM 100++/person<br></p>
+                </div>
+                <div class="dining-type">
+                    <h3>Poolside Dining</h3>
+                    <p>Relax by the pool with refreshing drinks and casual bites.<br>RM 150++/person<br></p>
+                </div>
+            </div>
+        </div>
+		
+		<div class="spacing">
+		
+		</div>
+		
+		<hr>
+		
+		<div class="footer">
+			<small>
+				<i>Copyright &copy 2024 The R&H Hotel</i>
+			</small>
+		</div>
+    </div>
+</body>
+
+</html>

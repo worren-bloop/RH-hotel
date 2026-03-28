@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    padding-top: 100px;
+    font-family: bodoni mt;
+    background-color: beige;
+}
+
+.topbar {
+    background-color: #2b3618;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.hamburger {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.hamburger div {
+    width: 30px;
+    height: 3px;
+    background-color: #d8a444;
+    margin: 4px 0;
+}
+
+.pop-out-menu {
+    height: 0;
+    width: 100%;
+    background-color: #333;
+    opacity: 0;
+    position: absolute;
+    left: 0;
+    top: 80px;
+    transition: height 0.5s ease, opacity 0.5s ease;
+    overflow: hidden;
+}
+
+#menuToggle:checked ~ .pop-out-menu {
+    height: 273px;
+    opacity: 0.98;
+}
+
+.pop-out-menu a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    padding: 10px 20px;
+    display: block;
+    text-align: left;
+}
+
+.pop-out-menu a:hover {
+    background-color: #666;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+
+.form-container {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+}
+
+.guest-details {
+    width: 60%;
+}
+
+.payment-details {
+    width: 35%;
+}
+
+h1 {
+    color: #2b3618;
+    text-align: center;
+    font-size: 50px;
+    margin: 0;
+}
+
+h2 {
+    color: #2b3618;
+    border-bottom: 2px solid #d8a444;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    display: inline-block;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, button {
+    padding: 10px;
+    border: 2px solid #2b3618;
+    border-radius: 5px;
+    font-family: bodoni mt;
+}
+
+button {
+    background-color: #d8a444;
+    color: white;
+    cursor: pointer;
+    width: 176px;
+    font-size: 18px;
+    padding: 15px;
+    margin-left: 255px;
+}
+
+button:hover {
+    background-color: #2b3618;
+    color: white;
+}
+
+.logo img {
+    width: 100px;
+    margin-right: 40px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2b3618;
+    color: white;
+}
+
+.line hr {
+    height: 70vh;
+}
+
+.head hr {
+    width: 90%;
+}
+
+.name {
+    width: 166px;
+}
+
+.guest-details input, .payment-details input {
+    width: 100%;
+}
